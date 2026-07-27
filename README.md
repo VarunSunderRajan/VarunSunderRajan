@@ -98,107 +98,37 @@ Before joining Robert Allan Ltd., I worked across several engineering and softwa
 * Data visualization and engineering dashboards
 
 
+```markdown
 ## 🛠️ Tech stack
 
 ### Languages
 
-<nobr>
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/MATLAB-E16737?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black">&nbsp;
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/LabVIEW-FFDB00?style=flat&logo=labview&logoColor=black">
-</nobr>
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white) ![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?style=flat&logo=labview&logoColor=black)
 
 ### CAD, Geometry & Ship Design
 
-<nobr>
-<img src="https://img.shields.io/badge/Rhino-801010?style=flat&logo=rhinoceros&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/RhinoCommon-801010?style=flat&logo=rhinoceros&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Computational%20Geometry-28536B?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/CAGD-4C566A?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/BricsCAD-CE1F3A?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/ShipConstructor-005A9C?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/OCX-37474F?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/CAD%20Interoperability-00796B?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/3D%20Structural%20Modelling-455A64?style=flat">
-</nobr>
+![Rhino](https://img.shields.io/badge/Rhino-801010?style=flat&logo=rhinoceros&logoColor=white) ![RhinoCommon](https://img.shields.io/badge/RhinoCommon-801010?style=flat&logo=rhinoceros&logoColor=white) ![Computational Geometry](https://img.shields.io/badge/Computational%20Geometry-28536B?style=flat) ![CAGD](https://img.shields.io/badge/CAGD-4C566A?style=flat) ![BricsCAD](https://img.shields.io/badge/BricsCAD-CE1F3A?style=flat) ![ShipConstructor](https://img.shields.io/badge/ShipConstructor-005A9C?style=flat) ![OCX](https://img.shields.io/badge/OCX-37474F?style=flat) ![CAD Interoperability](https://img.shields.io/badge/CAD%20Interoperability-00796B?style=flat) ![3D Structural Modelling](https://img.shields.io/badge/3D%20Structural%20Modelling-455A64?style=flat)
 
 ### Simulation & Engineering
 
-<nobr>
-<img src="https://img.shields.io/badge/MATLAB-E16737?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/Simulink-0076A8?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/ANSYS%20Fluent-FFB71B?style=flat&logo=ansys&logoColor=black">&nbsp;
-<img src="https://img.shields.io/badge/ANSYS%20CFX-FFB71B?style=flat&logo=ansys&logoColor=black">&nbsp;
-<img src="https://img.shields.io/badge/STAR--CCM%2B-009999?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/CFD-1565C0?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/FEA-C62828?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/Vessel%20Dynamics-0277BD?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/Manoeuvring%20Simulation-006064?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/Data%20Acquisition-546E7A?style=flat">
-</nobr>
+![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat) ![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=flat) ![ANSYS Fluent](https://img.shields.io/badge/ANSYS%20Fluent-FFB71B?style=flat&logo=ansys&logoColor=black) ![ANSYS CFX](https://img.shields.io/badge/ANSYS%20CFX-FFB71B?style=flat&logo=ansys&logoColor=black) ![STAR-CCM+](https://img.shields.io/badge/STAR--CCM%2B-009999?style=flat) ![CFD](https://img.shields.io/badge/CFD-1565C0?style=flat) ![FEA](https://img.shields.io/badge/FEA-C62828?style=flat) ![Vessel Dynamics](https://img.shields.io/badge/Vessel%20Dynamics-0277BD?style=flat) ![Manoeuvring Simulation](https://img.shields.io/badge/Manoeuvring%20Simulation-006064?style=flat) ![Data Acquisition](https://img.shields.io/badge/Data%20Acquisition-546E7A?style=flat)
 
 ### Optimization & Machine Learning
 
-<nobr>
-<img src="https://img.shields.io/badge/PlatEMO-8E24AA?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/GNNs-7B1FA2?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/Evolutionary%20Algorithms-512DA8?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/Multi--Objective%20Optimization-4527A0?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/OpenAI%20Gym-0081A5?style=flat&logo=openai&logoColor=white">
-</nobr>
+![PlatEMO](https://img.shields.io/badge/PlatEMO-8E24AA?style=flat) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![GNNs](https://img.shields.io/badge/GNNs-7B1FA2?style=flat) ![Evolutionary Algorithms](https://img.shields.io/badge/Evolutionary%20Algorithms-512DA8?style=flat) ![Multi-Objective Optimization](https://img.shields.io/badge/Multi--Objective%20Optimization-4527A0?style=flat) ![OpenAI Gym](https://img.shields.io/badge/OpenAI%20Gym-0081A5?style=flat&logo=openai&logoColor=white)
 
 ### Cloud & Infrastructure
 
-<nobr>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black">
-</nobr>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 ### Backend, Data & Web
 
-<nobr>
-<img src="https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB">&nbsp;
-<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white">
-</nobr>
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=flat) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white)
 
 ### Visualization
 
-<nobr>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black">&nbsp;
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat&logo=d3dotjs&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat&logo=chartdotjs&logoColor=white">&nbsp;
-<img src="https://img.shields.io/badge/Engineering%20Dashboards-37474F?style=flat">&nbsp;
-<img src="https://img.shields.io/badge/Simulation%20Visualization-00695C?style=flat">
-</nobr>
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat) ![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat&logo=d3dotjs&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat&logo=chartdotjs&logoColor=white) ![Engineering Dashboards](https://img.shields.io/badge/Engineering%20Dashboards-37474F?style=flat) ![Simulation Visualization](https://img.shields.io/badge/Simulation%20Visualization-00695C?style=flat)
+```
 
 
 ## 📌 Note
