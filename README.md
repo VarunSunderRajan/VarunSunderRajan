@@ -97,7 +97,7 @@ Before joining Robert Allan Ltd., I worked across several engineering and softwa
 * Reinforcement learning
 * Data visualization and engineering dashboards
 
-```markdown
+
 ## 🛠️ Tech stack
 
 ### Languages
@@ -199,7 +199,6 @@ Before joining Robert Allan Ltd., I worked across several engineering and softwa
 <img src="https://img.shields.io/badge/Engineering%20Dashboards-37474F?style=flat">&nbsp;
 <img src="https://img.shields.io/badge/Simulation%20Visualization-00695C?style=flat">
 </nobr>
-```
 
 
 ## 📌 Note
