@@ -98,7 +98,6 @@ Before joining Robert Allan Ltd., I worked across several engineering and softwa
 * Data visualization and engineering dashboards
 
 
-```markdown
 ## 🛠️ Tech stack
 
 ### Languages
@@ -128,7 +127,6 @@ Before joining Robert Allan Ltd., I worked across several engineering and softwa
 ### Visualization
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat) ![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat&logo=d3dotjs&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat&logo=chartdotjs&logoColor=white) ![Engineering Dashboards](https://img.shields.io/badge/Engineering%20Dashboards-37474F?style=flat) ![Simulation Visualization](https://img.shields.io/badge/Simulation%20Visualization-00695C?style=flat)
-```
 
 
 ## 📌 Note
